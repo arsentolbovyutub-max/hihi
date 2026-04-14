@@ -1,0 +1,125 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+.header{
+    width: 100%;
+    padding: 20px 0;
+    border-bottom: 1px solid lightgray;
+}
+
+.header__container{
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+}
+
+.header__logo{
+    font-size: 24px;
+    font-weight: bold;
+    color: darkslategray;
+}
+
+.header__logo-icon{
+    color: red;
+}
+
+.header__menu{
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.header__link{
+    text-decoration: none;
+    color: gray;
+    transition: 0.3s;
+}
+
+.header__link:hover{
+    color: black;
+}
+
+.header__auth{
+    display: flex;
+    gap: 10px;
+}
+
+.button{
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.3s;
+    border: 1px solid transparent;
+}
+
+.button--outline{
+    background: white;
+    border-color: aliceblue;
+    color: dodgerblue;
+}
+
+.button--outline:hover{
+    background: aliceblue;
+}
+
+.button--primary{
+    background: dodgerblue;
+    color: white;
+    border-color: dodgerblue;
+}
+
+.button--primary:hover{
+    background-color: blue;
+}
+
+.hero {
+    padding: 100px 20px;
+    text-align: center;
+}
+
+.hero__title{
+    font-size: 48px;
+    color: darkslategray;
+    margin-bottom: 26px;
+}
+
+.hero__subtitle{
+    font-size: 18px;
+    color: gray;
+
+    margin-bottom: 40px;
+}
+
+.hero__search-from{
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.hero__input-wrapper{
+    display: flex;
+    padding: 10px;
+    border: 1px solid lightblue;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px black;
+}
+
+.hero__input{
+    flex: 1;
+    border: none;
+    outline: none;
+    padding: 0 15px;
+    font-size: 16px;
+}
+
+.hero__input:focus{
+    background: whitesmoke;
+}
+
